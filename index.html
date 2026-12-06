@@ -6,11 +6,11 @@
     <meta name="color-scheme" content="dark" />
     <script>
       (function () {
-        /* Demo expiry — 2 December 2026, 02:00 AM Asia/Karachi (PKT, UTC+5),
-           i.e. 1 December 2026, 21:00 UTC. Runs in the <head>, before any
+        /* Demo expiry — 7 December 2026, 24:00 Asia/Karachi (PKT, UTC+5),
+           i.e. 7 December 2026, 19:00 UTC. Runs in the <head>, before any
            store content is parsed or shown, so an expired visit never
            flashes the store. Before that moment this changes nothing. */
-        if (Date.now() >= Date.UTC(2026, 11, 1, 21, 0, 0)) {
+        if (Date.now() >= Date.UTC(2026, 11, 7, 19, 0, 0)) {
           document.documentElement.classList.add("demo-expired");
         }
       })();
